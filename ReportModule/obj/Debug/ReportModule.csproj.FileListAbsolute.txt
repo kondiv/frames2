@@ -1,0 +1,13 @@
+D:\Projects\CSharpDesktop\Frames2\Host\modules\ReportModule.deps.json
+D:\Projects\CSharpDesktop\Frames2\Host\modules\ReportModule.dll
+D:\Projects\CSharpDesktop\Frames2\Host\modules\ReportModule.pdb
+D:\Projects\CSharpDesktop\Frames2\ReportModule\obj\Debug\ReportModule.csproj.AssemblyReference.cache
+D:\Projects\CSharpDesktop\Frames2\ReportModule\obj\Debug\ReportModule.GeneratedMSBuildEditorConfig.editorconfig
+D:\Projects\CSharpDesktop\Frames2\ReportModule\obj\Debug\ReportModule.AssemblyInfoInputs.cache
+D:\Projects\CSharpDesktop\Frames2\ReportModule\obj\Debug\ReportModule.AssemblyInfo.cs
+D:\Projects\CSharpDesktop\Frames2\ReportModule\obj\Debug\ReportModule.csproj.CoreCompileInputs.cache
+D:\Projects\CSharpDesktop\Frames2\ReportModule\obj\Debug\ReportMo.FD074EDE.Up2Date
+D:\Projects\CSharpDesktop\Frames2\ReportModule\obj\Debug\ReportModule.dll
+D:\Projects\CSharpDesktop\Frames2\ReportModule\obj\Debug\refint\ReportModule.dll
+D:\Projects\CSharpDesktop\Frames2\ReportModule\obj\Debug\ReportModule.pdb
+D:\Projects\CSharpDesktop\Frames2\ReportModule\obj\Debug\ref\ReportModule.dll

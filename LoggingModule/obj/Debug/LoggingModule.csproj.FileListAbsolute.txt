@@ -1,0 +1,13 @@
+D:\Projects\CSharpDesktop\Frames2\Host\modules\LoggingModule.deps.json
+D:\Projects\CSharpDesktop\Frames2\Host\modules\LoggingModule.dll
+D:\Projects\CSharpDesktop\Frames2\Host\modules\LoggingModule.pdb
+D:\Projects\CSharpDesktop\Frames2\LoggingModule\obj\Debug\LoggingModule.csproj.AssemblyReference.cache
+D:\Projects\CSharpDesktop\Frames2\LoggingModule\obj\Debug\LoggingModule.GeneratedMSBuildEditorConfig.editorconfig
+D:\Projects\CSharpDesktop\Frames2\LoggingModule\obj\Debug\LoggingModule.AssemblyInfoInputs.cache
+D:\Projects\CSharpDesktop\Frames2\LoggingModule\obj\Debug\LoggingModule.AssemblyInfo.cs
+D:\Projects\CSharpDesktop\Frames2\LoggingModule\obj\Debug\LoggingModule.csproj.CoreCompileInputs.cache
+D:\Projects\CSharpDesktop\Frames2\LoggingModule\obj\Debug\LoggingM.6C34FF23.Up2Date
+D:\Projects\CSharpDesktop\Frames2\LoggingModule\obj\Debug\LoggingModule.dll
+D:\Projects\CSharpDesktop\Frames2\LoggingModule\obj\Debug\refint\LoggingModule.dll
+D:\Projects\CSharpDesktop\Frames2\LoggingModule\obj\Debug\LoggingModule.pdb
+D:\Projects\CSharpDesktop\Frames2\LoggingModule\obj\Debug\ref\LoggingModule.dll

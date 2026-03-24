@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "EcZH8AzrRE4=",
+  "success": true,
+  "projectFilePath": "D:\\Projects\\CSharpDesktop\\Frames2\\Host\\Host.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\kondr\\.nuget\\packages\\microsoft.extensions.dependencyinjection\\10.0.5\\microsoft.extensions.dependencyinjection.10.0.5.nupkg.sha512",
+    "C:\\Users\\kondr\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\10.0.5\\microsoft.extensions.dependencyinjection.abstractions.10.0.5.nupkg.sha512"
+  ],
+  "logs": []
+}

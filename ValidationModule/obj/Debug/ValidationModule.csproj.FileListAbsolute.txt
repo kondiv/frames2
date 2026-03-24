@@ -1,0 +1,13 @@
+D:\Projects\CSharpDesktop\Frames2\Host\modules\ValidationModule.deps.json
+D:\Projects\CSharpDesktop\Frames2\Host\modules\ValidationModule.dll
+D:\Projects\CSharpDesktop\Frames2\Host\modules\ValidationModule.pdb
+D:\Projects\CSharpDesktop\Frames2\ValidationModule\obj\Debug\ValidationModule.csproj.AssemblyReference.cache
+D:\Projects\CSharpDesktop\Frames2\ValidationModule\obj\Debug\ValidationModule.GeneratedMSBuildEditorConfig.editorconfig
+D:\Projects\CSharpDesktop\Frames2\ValidationModule\obj\Debug\ValidationModule.AssemblyInfoInputs.cache
+D:\Projects\CSharpDesktop\Frames2\ValidationModule\obj\Debug\ValidationModule.AssemblyInfo.cs
+D:\Projects\CSharpDesktop\Frames2\ValidationModule\obj\Debug\ValidationModule.csproj.CoreCompileInputs.cache
+D:\Projects\CSharpDesktop\Frames2\ValidationModule\obj\Debug\Validati.1605214E.Up2Date
+D:\Projects\CSharpDesktop\Frames2\ValidationModule\obj\Debug\ValidationModule.dll
+D:\Projects\CSharpDesktop\Frames2\ValidationModule\obj\Debug\refint\ValidationModule.dll
+D:\Projects\CSharpDesktop\Frames2\ValidationModule\obj\Debug\ValidationModule.pdb
+D:\Projects\CSharpDesktop\Frames2\ValidationModule\obj\Debug\ref\ValidationModule.dll
